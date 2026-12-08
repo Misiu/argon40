@@ -7,10 +7,10 @@ requires-python = ">=3.14.2"
 [dependency-groups]
 dev = [
   "pre-commit-hooks==6.0.0",
-  "prek==0.5.11",
-  "pylint==4.1.4",
-  "ruff==0.17.5",
-  "zizmor==1.32.0",
+  "prek==0.6.1",
+  "pylint==4.1.5",
+  "ruff==0.17.6",
+  "zizmor==1.33.1",
 ]
 test = [
   "pytest-homeassistant-custom-component==0.13.375",
@@ -21,7 +21,7 @@ test-min = [
 
 [tool.uv]
 package = false
-required-version = "==0.13.9"
+required-version = "==0.13.13"
 conflicts = [[{ group = "test" }, { group = "test-min" }]]
 
 [tool.pylint.messages_control]
