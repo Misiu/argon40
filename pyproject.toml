@@ -10,7 +10,7 @@ dev = [
   "prek==0.6.1",
   "pylint==4.1.5",
   "ruff==0.17.6",
-  "zizmor==1.33.1",
+  "zizmor==1.34.0",
 ]
 test = [
   "pytest-homeassistant-custom-component==0.13.375",
